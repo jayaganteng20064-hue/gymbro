@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymBro - Jadwal Latihan Anda</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-image"></div>
+        <div class="loading-text">GymBro</div>
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+        <header>
+            <div class="container">
+                <div class="logo">
+                    <h1>Gym<span>Bro</span></h1>
+                    <a href="admin.html" class="admin-link">
+                        <i class="fas fa-user-shield"></i> Admin
+                    </a>
+                </div>
+            </div>
+        </header>
+        
+        <div class="container">
+            <div class="search-section">
+                <h2>Cari Gerakan Latihan</h2>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Masukkan nama gerakan atau kelompok otot (contoh: leg, chest, shoulder)">
+                    <button id="searchBtn"><i class="fas fa-search"></i> Cari</button>
+                </div>
+            </div>
+            
+            <div class="search-results" id="searchResults">
+                <!-- Search results will be displayed here -->
+            </div>
+            
+            <h2 class="section-title">Jadwal Latihan Mingguan Anda</h2>
+            
+            <div class="workout-days" id="workoutDays">
+                <!-- Day cards will be generated here -->
+            </div>
+        </div>
+        
+        <footer>
+            <div class="container">
+                <p>&copy; 2023 GymBro - Manajemen Jadwal Latihan | <a href="admin.html">Admin Panel</a></p>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
